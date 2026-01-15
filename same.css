@@ -1,0 +1,256 @@
+ :root {
+            --primary-color: #0d8ca1; /* The Teal Blue color from the image */
+            --secondary-color: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* --- Navbar --- */
+        .navbar {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.7), transparent);
+            padding-top: 20px;
+        }
+        .nav-link {
+            color: white !important;
+            font-weight: 500;
+            margin-right: 15px;
+        }
+        .btn-call {
+            background-color: rgba(255,255,255,0.2);
+            color: white;
+            border-radius: 20px;
+            padding: 5px 20px;
+        }
+
+        /* --- Hero Section --- */
+        .hero-section {
+            background: url('man-stands-beach-with-surfboard.jpg') no-repeat center center/cover;
+            height: 85vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        .hero-overlay {
+            background: rgba(0,0,0,0.3);
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+        }
+
+        /* --- Search Bar --- */
+        .search-container {
+            background-color: var(--primary-color);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: -40px; /* Overlap effect */
+            position: relative;
+            z-index: 10;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .search-input {
+            border: none;
+            border-radius: 5px;
+            padding: 15px;
+            width: 100%;
+        }
+
+        /* --- Sections Common --- */
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        .see-all {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* --- Lifestyle / Destinations --- */
+        .lifestyle-card {
+            height: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .lifestyle-card:hover {
+            transform: scale(1.02);
+        }
+        .lifestyle-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .lifestyle-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            padding: 20px;
+            color: white;
+        }
+
+        /* --- Tour Cards --- */
+        .tour-card {
+            border: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: 0.3s;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .tour-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+        .discount-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background-color: #dc3545;
+            color: white;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        .price-text {
+            color: var(--primary-color);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* --- Need Assistance --- */
+        .assistance-section {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('Surfers_waiting_for_wave.jpg');
+            background-position: center;
+            background-size: cover;
+            color: white;
+            padding: 200px 0;
+
+            text-align: center;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: #1a1a1a;
+            color: #bbb;
+            padding: 60px 0 20px;
+            font-size: 0.9rem;
+        }
+        footer h5 {
+            color: white;
+            margin-bottom: 20px;
+        }
+        footer ul {
+            list-style: none;
+            padding: 0;
+        }
+        footer ul li {
+            margin-bottom: 10px;
+        }
+        footer a {
+            color: #bbb;
+            text-decoration: none;
+        }
+        footer a:hover {
+            color: white;
+        }
+        #link{
+            text-decoration:none;
+           
+           
+        }
+       /* --- Desktop Style (Base) --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    position: relative;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+.menu-toggle, .hamburger {
+    display: none; /* Caché sur ordinateur */
+}
+
+/* --- Mobile Style (Max 768px) --- */
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+        z-index: 1100;
+    }
+
+    .hamburger span {
+        display: block;
+        width: 25px;
+        height: 3px;
+        background-color: white;
+        border-radius: 2px;
+        transition: 0.3s;
+    }
+
+    /* Le menu en colonne */
+    .nav-links {
+        display: none; /* Caché par défaut */
+        flex-direction: column;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background-color: rgba(0, 0, 0, 0.9); /* Fond sombre pour lisibilité */
+        padding: 80px 0 30px 0;
+        text-align: center;
+    }
+
+    .nav-links li {
+        margin: 15px 0;
+    }
+
+    /* Afficher le menu quand la checkbox est cochée */
+    .menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+
+    /* Optionnel: Animation X pour le bouton quand on clique */
+    .menu-toggle:checked ~ .hamburger span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+    .menu-toggle:checked ~ .hamburger span:nth-child(2) { opacity: 0; }
+    .menu-toggle:checked ~ .hamburger span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+    .menu-toggle {
+        display: none;
+    }
+}
